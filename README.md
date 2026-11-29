@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 21,150 · **Forks**: 2,203 · **Open issues**: 13,233 · **Contributors**: 392
+- **Stars**: 21,153 · **Forks**: 2,203 · **Open issues**: 13,233 · **Contributors**: 392
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 0 | 9 | 9 | 56 | 0 |
-| last60d | 2026-09-29 | 1 | 0 | 21 | 45 | 120 | 0 |
-| 90d | 2026-08-30 | 1 | 0 | 41 | 64 | 158 | 0 |
-| last180d | 2026-06-01 | 13 | 1587 | 150 | 208 | 325 | 1127 |
-| 360d | 2025-12-03 | 38 | 5474 | 308 | 547 | 680 | 3305 |
-| last720d | 2024-12-08 | 100 | 14771 | 417 | 1540 | 1247 | 7176 |
+| 30d | 2026-10-30 | 1 | 0 | 9 | 9 | 52 | 0 |
+| last60d | 2026-09-30 | 1 | 0 | 21 | 45 | 118 | 0 |
+| 90d | 2026-08-31 | 1 | 0 | 41 | 62 | 157 | 0 |
+| last180d | 2026-06-02 | 13 | 1543 | 149 | 205 | 324 | 1031 |
+| 360d | 2025-12-04 | 38 | 5445 | 307 | 545 | 677 | 3237 |
+| last720d | 2024-12-09 | 100 | 14723 | 417 | 1540 | 1246 | 7176 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for teleport lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:40:19Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:31:39Z._
