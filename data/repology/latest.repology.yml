@@ -97,9 +97,9 @@
   srcname: net/teleport
   binname: teleport
   visiblename: teleport
-  version: 18.11.1
+  version: 18.11.10
   origversion: null
-  status: outdated
+  status: newest
   summary: Teleport SSH server and Certificate Authority
   maintainers:
     - gclawes@github
@@ -381,6 +381,40 @@
   status: legacy
   summary: Certificate authority and access plane for SSH, Kubernetes, web applications, and databases
   maintainers:
+    - arian.vanputten@gmail.com
+    - justinas@justinas.org
+    - yann.hodique@gmail.com
+    - tomberek@gmail.com
+    - techknowlogick@gitea.com
+    - juliusfreudenberger@github
+  licenses:
+    - AGPL-3.0-or-later
+- repo: nix_stable_26_11
+  srcname: teleport
+  visiblename: teleport
+  version: 18.10.0
+  origversion: null
+  status: outdated
+  summary: Certificate authority and access plane for SSH, Kubernetes, web applications, and databases
+  maintainers:
+    - andersk@mit.edu
+    - arian.vanputten@gmail.com
+    - justinas@justinas.org
+    - yann.hodique@gmail.com
+    - tomberek@gmail.com
+    - techknowlogick@gitea.com
+    - juliusfreudenberger@github
+  licenses:
+    - AGPL-3.0-or-later
+- repo: nix_stable_26_11
+  srcname: teleport_18
+  visiblename: teleport
+  version: 18.10.0
+  origversion: null
+  status: outdated
+  summary: Certificate authority and access plane for SSH, Kubernetes, web applications, and databases
+  maintainers:
+    - andersk@mit.edu
     - arian.vanputten@gmail.com
     - justinas@justinas.org
     - yann.hodique@gmail.com
