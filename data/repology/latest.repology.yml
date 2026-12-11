@@ -72,7 +72,7 @@
   binname: teleport
   visiblename: security/teleport
   version: 5.2.5
-  origversion: 5.2.5_36
+  origversion: 5.2.5_37
   status: outdated
   summary: Centralized access gateway using the SSH protocol
   maintainers:
@@ -462,7 +462,7 @@
   binname: teleport
   visiblename: net/teleport
   version: 18.11.1
-  origversion: 18.11.1p3
+  origversion: 18.11.1p4
   status: outdated
   summary: reverse-proxy with built-in authentication and auditing
   maintainers:
