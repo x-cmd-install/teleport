@@ -35,7 +35,7 @@
   visiblename: teleport-bin
   version: 18.11.10
   origversion: 18.11.10-1
-  status: newest
+  status: outdated
   summary: Modern SSH server for teams managing distributed infrastructure
   maintainers:
     - axionl@aur
@@ -82,7 +82,7 @@
 - repo: homebrew
   srcname: teleport
   visiblename: teleport
-  version: 18.11.10
+  version: 19.0.2
   origversion: null
   status: newest
   summary: Modern SSH server for teams managing distributed infrastructure
@@ -99,7 +99,7 @@
   visiblename: teleport
   version: 18.11.10
   origversion: null
-  status: newest
+  status: outdated
   summary: Teleport SSH server and Certificate Authority
   maintainers:
     - gclawes@github
@@ -503,6 +503,6 @@
   visiblename: teleport
   version: 18.11.10
   origversion: null
-  status: newest
+  status: outdated
   licenses:
     - AGPL-3.0
