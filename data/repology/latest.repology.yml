@@ -21,9 +21,9 @@
   srcname: teleport
   binname: teleport
   visiblename: teleport
-  version: 18.10.0
-  origversion: 18.10.0-1
-  status: outdated
+  version: 19.0.2
+  origversion: 19.0.2-2
+  status: newest
   summary: Modern SSH server for teams managing distributed infrastructure
   maintainers:
     - fuhry@aur
@@ -490,7 +490,7 @@
     - teleport-fdpass-teleport
   visiblename: teleport
   version: 17.7.26
-  origversion: 17.7.26-1.4
+  origversion: 17.7.26-1.5
   status: outdated
   summary: Identity-aware, multi-protocol access proxy
   licenses:
