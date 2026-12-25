@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 834 · **Merged PRs**: 48613 · **Open PRs**: 497 · **Closed issues**: 10520 · **Open issues**: 2770 · **Commits**: 27925
+- **Releases**: 834 · **Merged PRs**: 48613 · **Open PRs**: 497 · **Closed issues**: 10521 · **Open issues**: 2769 · **Commits**: 27925
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 11 | 13 | 50 | 0 |
-| last60d | 2026-10-25 | 1 | 0 | 19 | 29 | 105 | 0 |
-| 90d | 2026-09-25 | 1 | 0 | 32 | 68 | 163 | 0 |
-| last180d | 2026-06-27 | 5 | 981 | 130 | 184 | 309 | 744 |
-| 360d | 2025-12-29 | 33 | 5070 | 300 | 528 | 680 | 3078 |
-| last720d | 2025-01-03 | 100 | 14093 | 417 | 1525 | 1246 | 6881 |
+| 30d | 2026-11-25 | 0 | 0 | 11 | 13 | 47 | 0 |
+| last60d | 2026-10-26 | 1 | 0 | 19 | 29 | 103 | 0 |
+| 90d | 2026-09-26 | 1 | 0 | 32 | 68 | 163 | 0 |
+| last180d | 2026-06-28 | 5 | 981 | 130 | 184 | 309 | 744 |
+| 360d | 2025-12-30 | 33 | 5060 | 299 | 529 | 679 | 3078 |
+| last720d | 2025-01-04 | 100 | 14092 | 417 | 1526 | 1245 | 6872 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for teleport lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:05:14Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:51:39Z._
