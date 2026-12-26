@@ -506,3 +506,53 @@
   status: outdated
   licenses:
     - AGPL-3.0
+- repo: vaur
+  srcname: teleport
+  binname: teleport
+  visiblename: teleport
+  version: 19.0.2
+  origversion: 19.0.2-2
+  status: newest
+  summary: Modern SSH server for teams managing distributed infrastructure
+  maintainers:
+    - fuhry@aur
+  licenses:
+    - AGPLv3
+- repo: vaur
+  srcname: teleport-bin
+  binname: teleport-bin
+  visiblename: teleport-bin
+  version: 18.11.10
+  origversion: 18.11.10-1
+  status: outdated
+  summary: Modern SSH server for teams managing distributed infrastructure
+  maintainers:
+    - axionl@aur
+    - mdeboer@aur
+    - gromit@aur
+  licenses:
+    - LicenseRef-TeleportCommunityLicense
+- repo: vaur
+  srcname: teleport-git
+  binname: teleport-client-git
+  visiblename: teleport-client-git
+  version: r7049.38b24f680
+  origversion: r7049.38b24f680-1
+  status: rolling
+  summary: Modern SSH server for teams managing distributed infrastructure
+  maintainers:
+    - fuhry@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: teleport-git
+  binname: teleport-git
+  visiblename: teleport-git
+  version: r7049.38b24f680
+  origversion: r7049.38b24f680-1
+  status: rolling
+  summary: Modern SSH server for teams managing distributed infrastructure
+  maintainers:
+    - fuhry@aur
+  licenses:
+    - Apache
