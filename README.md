@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 21,226 · **Forks**: 2,217 · **Open issues**: 13,291 · **Contributors**: 393
+- **Stars**: 21,229 · **Forks**: 2,220 · **Open issues**: 13,291 · **Contributors**: 393
 
 ## Totals (cumulative)
 
@@ -57,22 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 10 | 13 | 47 | 0 |
-| last60d | 2026-10-27 | 1 | 0 | 19 | 28 | 101 | 0 |
-| 90d | 2026-09-27 | 1 | 0 | 31 | 68 | 164 | 0 |
-| last180d | 2026-06-29 | 5 | 947 | 130 | 181 | 307 | 744 |
-| 360d | 2025-12-31 | 33 | 5043 | 299 | 529 | 680 | 3078 |
-| last720d | 2025-01-05 | 100 | 14090 | 417 | 1526 | 1246 | 6872 |
-
-## Distribution status
-
-Reported by **37** distros on [repology.org](https://repology.org/project/teleport). **3** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `19.0.2` | ✅ latest |
-| Nix unstable | `18.10.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `17.7.26` | ⚠️ outdated |
+| 30d | 2026-11-27 | 0 | 0 | 10 | 13 | 47 | 0 |
+| last60d | 2026-10-28 | 1 | 0 | 18 | 28 | 100 | 0 |
+| 90d | 2026-09-28 | 1 | 0 | 31 | 68 | 162 | 0 |
+| last180d | 2026-06-30 | 4 | 901 | 125 | 178 | 305 | 671 |
+| 360d | 2026-01-01 | 33 | 5030 | 299 | 529 | 680 | 3030 |
+| last720d | 2025-01-06 | 100 | 14046 | 417 | 1523 | 1245 | 6872 |
 
 ## Improve this data
 
@@ -83,4 +73,4 @@ Install metadata for teleport lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:44:44Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:49:10Z._
