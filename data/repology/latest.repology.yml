@@ -242,6 +242,18 @@
     - juliusfreudenberger@github
   licenses:
     - AGPL-3.0-or-later
+- repo: openbsd
+  srcname: net/teleport
+  binname: teleport
+  visiblename: net/teleport
+  version: 18.11.1
+  origversion: 18.11.1p4
+  status: outdated
+  summary: reverse-proxy with built-in authentication and auditing
+  maintainers:
+    - stsp@openbsd.org
+  categories:
+    - net
 - repo: nix_stable_25_05
   srcname: teleport_17
   visiblename: teleport
@@ -457,18 +469,6 @@
     - juliusfreudenberger@github
   licenses:
     - AGPL-3.0-or-later
-- repo: openbsd
-  srcname: net/teleport
-  binname: teleport
-  visiblename: net/teleport
-  version: 18.11.1
-  origversion: 18.11.1p4
-  status: outdated
-  summary: reverse-proxy with built-in authentication and auditing
-  maintainers:
-    - stsp@openbsd.org
-  categories:
-    - net
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: teleport
