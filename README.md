@@ -47,32 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 21,232 · **Forks**: 2,223 · **Open issues**: 13,291 · **Contributors**: 393
+- **Stars**: 21,237 · **Forks**: 2,223 · **Open issues**: 13,291 · **Contributors**: 393
 
 ## Totals (cumulative)
 
-- **Releases**: 834 · **Merged PRs**: 48613 · **Open PRs**: 499 · **Closed issues**: 10521 · **Open issues**: 2770 · **Commits**: 27925
+- **Releases**: 834 · **Merged PRs**: 48613 · **Open PRs**: 499 · **Closed issues**: 10527 · **Open issues**: 2764 · **Commits**: 27925
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 12 | 13 | 47 | 0 |
-| last60d | 2026-10-29 | 1 | 0 | 20 | 28 | 97 | 0 |
-| 90d | 2026-09-29 | 1 | 0 | 32 | 65 | 160 | 0 |
-| last180d | 2026-07-01 | 4 | 887 | 126 | 174 | 303 | 671 |
-| 360d | 2026-01-02 | 33 | 5018 | 300 | 528 | 679 | 3030 |
-| last720d | 2025-01-07 | 100 | 14014 | 419 | 1521 | 1245 | 6848 |
-
-## Distribution status
-
-Reported by **37** distros on [repology.org](https://repology.org/project/teleport). **3** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `19.0.2` | ✅ latest |
-| Nix unstable | `18.10.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `17.7.26` | ⚠️ outdated |
+| 30d | 2026-11-29 | 0 | 0 | 12 | 14 | 43 | 0 |
+| last60d | 2026-10-30 | 1 | 0 | 20 | 31 | 90 | 0 |
+| 90d | 2026-09-30 | 1 | 0 | 32 | 71 | 152 | 0 |
+| last180d | 2026-07-02 | 3 | 859 | 126 | 177 | 297 | 671 |
+| 360d | 2026-01-03 | 33 | 5016 | 300 | 534 | 673 | 3030 |
+| last720d | 2025-01-08 | 100 | 13977 | 418 | 1522 | 1236 | 6828 |
 
 ## Improve this data
 
@@ -83,4 +73,4 @@ Install metadata for teleport lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:07:33Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:07:19Z._
