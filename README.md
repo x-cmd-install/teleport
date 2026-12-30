@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 21,237 · **Forks**: 2,223 · **Open issues**: 13,291 · **Contributors**: 393
+- **Stars**: 21,241 · **Forks**: 2,226 · **Open issues**: 13,292 · **Contributors**: 393
 
 ## Totals (cumulative)
 
-- **Releases**: 834 · **Merged PRs**: 48613 · **Open PRs**: 499 · **Closed issues**: 10527 · **Open issues**: 2764 · **Commits**: 27925
+- **Releases**: 834 · **Merged PRs**: 48613 · **Open PRs**: 498 · **Closed issues**: 10527 · **Open issues**: 2765 · **Commits**: 27925
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 12 | 14 | 43 | 0 |
-| last60d | 2026-10-30 | 1 | 0 | 20 | 31 | 90 | 0 |
-| 90d | 2026-09-30 | 1 | 0 | 32 | 71 | 152 | 0 |
-| last180d | 2026-07-02 | 3 | 859 | 126 | 177 | 297 | 671 |
-| 360d | 2026-01-03 | 33 | 5016 | 300 | 534 | 673 | 3030 |
-| last720d | 2025-01-08 | 100 | 13977 | 418 | 1522 | 1236 | 6828 |
+| 30d | 2026-11-30 | 0 | 0 | 11 | 14 | 41 | 0 |
+| last60d | 2026-10-31 | 1 | 0 | 19 | 31 | 91 | 0 |
+| 90d | 2026-10-01 | 1 | 0 | 29 | 71 | 153 | 0 |
+| last180d | 2026-07-03 | 3 | 845 | 124 | 177 | 296 | 671 |
+| 360d | 2026-01-04 | 33 | 5016 | 299 | 533 | 674 | 3030 |
+| last720d | 2025-01-09 | 100 | 13943 | 417 | 1520 | 1237 | 6809 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for teleport lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:07:19Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:09:34Z._
