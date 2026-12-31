@@ -26,13 +26,13 @@ Total: **3,052,391** lines of code across **9778** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.6 / 10**
+Overall score: **4.5 / 10**
 
 Lowest-scoring checks:
 
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Maintained** (2/10) — 0 commit(s) and 3 issue activity found in the last 90 days -- score normalized to 2
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 21,241 · **Forks**: 2,226 · **Open issues**: 13,292 · **Contributors**: 393
+- **Stars**: 21,242 · **Forks**: 2,226 · **Open issues**: 13,293 · **Contributors**: 393
 
 ## Totals (cumulative)
 
-- **Releases**: 834 · **Merged PRs**: 48613 · **Open PRs**: 498 · **Closed issues**: 10527 · **Open issues**: 2765 · **Commits**: 27925
+- **Releases**: 834 · **Merged PRs**: 48613 · **Open PRs**: 498 · **Closed issues**: 10527 · **Open issues**: 2766 · **Commits**: 27925
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 11 | 14 | 41 | 0 |
-| last60d | 2026-10-31 | 1 | 0 | 19 | 31 | 91 | 0 |
-| 90d | 2026-10-01 | 1 | 0 | 29 | 71 | 153 | 0 |
-| last180d | 2026-07-03 | 3 | 845 | 124 | 177 | 296 | 671 |
-| 360d | 2026-01-04 | 33 | 5016 | 299 | 533 | 674 | 3030 |
-| last720d | 2025-01-09 | 100 | 13943 | 417 | 1520 | 1237 | 6809 |
+| 30d | 2026-12-01 | 0 | 0 | 10 | 13 | 40 | 0 |
+| last60d | 2026-11-01 | 1 | 0 | 19 | 31 | 91 | 0 |
+| 90d | 2026-10-02 | 1 | 0 | 28 | 70 | 152 | 0 |
+| last180d | 2026-07-04 | 3 | 842 | 124 | 177 | 297 | 671 |
+| 360d | 2026-01-05 | 33 | 4986 | 298 | 532 | 674 | 3030 |
+| last720d | 2025-01-10 | 100 | 13915 | 417 | 1516 | 1238 | 6791 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for teleport lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:09:34Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:12:52Z._

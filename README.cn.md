@@ -26,13 +26,13 @@ x install teleport
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.6 / 10**
+总评分: **4.5 / 10**
 
 评分最低的几项:
 
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Maintained** (2/10) — 0 commit(s) and 3 issue activity found in the last 90 days -- score normalized to 2
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
 
@@ -47,22 +47,22 @@ x install teleport
 
 ## 流行度
 
-- **Star**: 21,241 · **Fork**: 2,226 · **开放 issue**: 13,292 · **贡献者**: 393
+- **Star**: 21,242 · **Fork**: 2,226 · **开放 issue**: 13,293 · **贡献者**: 393
 
 ## 累计统计
 
-- **发布数**: 834 · **已合并 PR**: 48613 · **开放 PR**: 498 · **已关闭 issue**: 10527 · **开放 issue**: 2765 · **提交数**: 27925
+- **发布数**: 834 · **已合并 PR**: 48613 · **开放 PR**: 498 · **已关闭 issue**: 10527 · **开放 issue**: 2766 · **提交数**: 27925
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 11 | 14 | 41 | 0 |
-| last60d | 2026-10-31 | 1 | 0 | 19 | 31 | 91 | 0 |
-| 90d | 2026-10-01 | 1 | 0 | 29 | 71 | 153 | 0 |
-| last180d | 2026-07-03 | 3 | 845 | 124 | 177 | 296 | 671 |
-| 360d | 2026-01-04 | 33 | 5016 | 299 | 533 | 674 | 3030 |
-| last720d | 2025-01-09 | 100 | 13943 | 417 | 1520 | 1237 | 6809 |
+| 30d | 2026-12-01 | 0 | 0 | 10 | 13 | 40 | 0 |
+| last60d | 2026-11-01 | 1 | 0 | 19 | 31 | 91 | 0 |
+| 90d | 2026-10-02 | 1 | 0 | 28 | 70 | 152 | 0 |
+| last180d | 2026-07-04 | 3 | 842 | 124 | 177 | 297 | 671 |
+| 360d | 2026-01-05 | 33 | 4986 | 298 | 532 | 674 | 3030 |
+| last720d | 2025-01-10 | 100 | 13915 | 417 | 1516 | 1238 | 6791 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ teleport 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T06:09:35Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T06:12:53Z._
