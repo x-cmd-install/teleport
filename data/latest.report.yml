@@ -7,7 +7,7 @@ about:
   latestVersion: "v18.11.10"
   latestRelease: "v18.11.10"
   latestPrerelease: "v18.10.0-rc.2"
-  collectedAt: 2027-01-01T06:38:19Z
+  collectedAt: 2027-01-02T05:57:13Z
 timeline:
   created: 2015-03-02
   lastCommit: 2026-08-25
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-11-16
   lastPrerelease: 2026-07-07
 popularity:
-  star: 21242
+  star: 21243
   watcher: 235
   fork: 2227
   release: 834
@@ -45,63 +45,63 @@ language:
 totalBytes: 75860667
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
-    openPR: 10
-    closedIssue: 13
+    openPR: 9
+    closedIssue: 12
     openIssue: 37
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 1
     mergedPR: 0
     openPR: 19
-    closedIssue: 31
-    openIssue: 90
+    closedIssue: 30
+    openIssue: 87
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 1
     mergedPR: 0
     openPR: 28
     closedIssue: 67
-    openIssue: 150
+    openIssue: 148
     commit: 0
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 3
-    mergedPR: 842
-    openPR: 124
-    closedIssue: 176
+    mergedPR: 822
+    openPR: 120
+    closedIssue: 173
     openIssue: 297
     commit: 671
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 33
-    mergedPR: 4964
-    openPR: 298
-    closedIssue: 531
-    openIssue: 673
+    mergedPR: 4936
+    openPR: 297
+    closedIssue: 529
+    openIssue: 669
     commit: 3030
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
     mergedPR: 13907
-    openPR: 417
+    openPR: 416
     closedIssue: 1517
     openIssue: 1237
     commit: 6780
 total:
   release: 834
   mergedPR: 48613
-  openPR: 498
+  openPR: 497
   closedIssue: 10528
   openIssue: 2765
   commit: 27925
 ---
 path: /home/runner/.x-repo/github.com/gravitational/teleport
-collectedAt: 2027-01-01T06:40:40Z
+collectedAt: 2027-01-02T05:59:46Z
 loc:
   Go:
     code: 2339410
